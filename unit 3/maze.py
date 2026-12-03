@@ -35,5 +35,5 @@ def print_maze(grid):
         print("".join("#" if cell else "." for cell in row))
 
 
-maze = generate_maze(8, 5)
+maze = generate_maze(12, 5)
 print_maze(maze)

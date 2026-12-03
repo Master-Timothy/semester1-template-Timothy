@@ -26,8 +26,7 @@ countdown(5)
 def sum_list(items):
     if not items:
         return 0 #base case
-    return items[0] + sum_list(items[1:]) #recursive case
-    #items[1:] ->   [StartingIndex:EndingIndex]
+    return items[0] + sum_list(items[1:])
 
 
 print(sum_list([1, 2, 3, 4])) #10
