@@ -9,15 +9,15 @@
 
 (defn battle-report [enemies]
   {;; TODO 1: get every enemy's name
-   :roster nil
+   :roster (map :name enemies)
 
    ;; TODO 2: get the names of only the weak enemies (use weak?)
-   :weak-enemies nil
+   :weak-enemies (map :name (filter weak?  enemies))
 
    ;; TODO 3: sum up every enemy's :hp
-   :total-hp nil
+   :total-hp (reduce + (map :hp enemies))
 
    ;; TODO 4: find the name of the enemy with the highest :attack
-   :strongest nil})
+   :strongest (:name (apply max-key :attack enemies))})
 
-(battle-report enemies)
+(print(battle-report enemies))

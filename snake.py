@@ -30,6 +30,18 @@ class SnakeBody:
 
 
     def delete(self, value):
+        if self.head is None:
+            return
+        if self.head.value == value:
+            self.head = self.head.next
+        current = self.head
+        while current.next is not None:
+            if current.next.value == value:
+                current.next = current.next.next
+                return
+            current = current.next
+        return
+
         # TODO: handle two cases --
         # 1. the value is at self.head
         # the value is somewhere further down the chain 

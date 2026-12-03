@@ -34,6 +34,12 @@ class DoublyLinkedList:
         print("None")
 
     def remove_last(self):
+        self.tail.prev.next = None
+        self.tail = self.tail.prev
+        
+            self.prev.next = self.tail
+
+         
         # TODO: implement removing the last element
         # update self.tail and last nodes .next
         pass

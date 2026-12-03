@@ -14,3 +14,8 @@
 
 (defn delete-segment [snake value]
   (remove #(= % value) snake))
+
+(defn new-but-last [list]
+      (loop [ret [] s list]))
+
+

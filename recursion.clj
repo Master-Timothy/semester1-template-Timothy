@@ -13,4 +13,6 @@
     (+ (first items) (sum-list (rest items)))))
 
 (println (sum-list '(1 2 3 4))) ;=> 10
-
+; (sum-list '(1 2 3 4))
+;    (+ 1 (sum-list '(2 3 4)))
+;         (+ 2 (sum-list '(3 4)))
